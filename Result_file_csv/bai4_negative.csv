@@ -1,0 +1,7 @@
+HOTEL;{(không,239),(khách,182),(sạn,148),(phòng,108),(resort,77)}
+ROOMS;{(phòng,675),(không,363),(khách,169),(sạn,135),(ốc,128)}
+SERVICE;{(không,227),(phòng,220),(khách,151),(viên,125),(nhân,125)}
+LOCATION;{(xa,73),(trí,59),(vị,58),(trung,58),(tâm,56)}
+FACILITIES;{(không,124),(bơi,66),(khách,64),(hồ,58),(phòng,57)}
+FOOD&DRINKS;{(ăn,215),(sáng,209),(không,180),(món,135),(bữa,86)}
+ROOM_AMENITIES;{(không,322),(phòng,313),(khách,136),(nước,119),(cũ,114)}
